@@ -266,6 +266,9 @@ do
   vim.keymap.set('n', '<M-f>', '<C-f>', { desc = 'Move down page' })
   vim.keymap.set('v', '<M-f>', '<C-f>', { desc = 'Move down page' })
 
+  -- toggle word wrapping
+  vim.keymap.set('n', '<leader>W', ':set wrap!\n', { desc = 'Toggle word [W]rap' })
+
   -- NOTE: Some terminals have colliding keymaps or are not able to send distinct keycodes
   -- vim.keymap.set("n", "<C-S-h>", "<C-w>H", { desc = "Move window to the left" })
   -- vim.keymap.set("n", "<C-S-l>", "<C-w>L", { desc = "Move window to the right" })
