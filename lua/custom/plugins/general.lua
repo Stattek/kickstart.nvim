@@ -54,9 +54,25 @@ do
       week_header = {
         enable = false,
       },
+      header = { -- figlet 'roman' font
+        [[         .                 .       .             oooo]],
+        [[       .o8               .o8     .o8             `888]],
+        [[   .oooo.o .o888oo  .oooo.   .o888oo .o888oo  .ooooo.   888  oooo]],
+        [[  d88(  "8   888   `P  )88b    888     888   d88' `88b  888 .8P']],
+        [[`"Y88b.    888    .oP"888    888     888   888ooo888  888888.]],
+        [[  o.  )88b   888 . d8(  888    888 .   888 . 888    .o  888 `88b.]],
+        [[   8""888P'   "888" `Y888""8o   "888"   "888" `Y8bod8P' o888o o888o]],
+      },
       footer = { '🇺🇸' },
     },
   }
+
+  -- Color the dashboard header royal purple
+  -- Re-applied on ColorScheme so it survives theme switches.
+  vim.api.nvim_create_autocmd('ColorScheme', {
+    callback = function() vim.api.nvim_set_hl(0, 'DashboardHeader', { fg = '#9d7cd8' }) end,
+  })
+  vim.api.nvim_set_hl(0, 'DashboardHeader', { fg = '#9d7cd8' })
 
   vim.pack.add { url_helper.gh 'kdheepak/lazygit.nvim', url_helper.gh 'nvim-lua/plenary.nvim' }
   local lazygit = require 'lazygit'
