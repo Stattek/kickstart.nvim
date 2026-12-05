@@ -56,6 +56,7 @@ do
       },
       header = { -- figlet 'roman' font
         -- NOTE: to get this to center properly, whitespace had to be added to the end
+        -- to make each string the same length.
         [[             .                 .       .             oooo       ]],
         [[           .o8               .o8     .o8             `888       ]],
         [[ .oooo.o .o888oo  .oooo.   .o888oo .o888oo  .ooooo.   888  oooo ]],
