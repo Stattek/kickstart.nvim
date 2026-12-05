@@ -68,7 +68,6 @@ do
       footer = { '🇺🇸' },
     },
   }
-
   -- Color the dashboard header royal purple
   -- Re-applied on ColorScheme so it survives theme switches.
   vim.api.nvim_create_autocmd('ColorScheme', {
